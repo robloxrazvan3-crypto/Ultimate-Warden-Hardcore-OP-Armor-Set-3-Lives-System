@@ -1,2 +1,11 @@
-# Ultimate-Warden-Hardcore-OP-Armor-Set-3-Lives-System
-Ultimate Warden Hardcore featuring OP Armor with Protection 10 and an OP Sword with Sharpness 10. The system includes a 3-lives mechanic and automatic 24-hour temp-bans for players who lose all lives. Includes Sonic Boom sounds and Darkness effects on hit. High performance and easy to install. Requires Skript and SkBee plugins to function.
+SMP Core Custom Rewards, OP
+FEATURES
+Custom OP Gear: High-tier Netherite armor and weapons with custom names, lore, and over-enchanted stats.
+Combat Rewards: Automated diamond and golden apple rewards when a player defeats another player.
+Visual Feedback: Includes Action Bar notifications, Titles, and Sound Effects for a premium feel.
+Dynamic Help List: A professional /smp menu that adapts based on player permissions (Admin vs Player view).
+Join Notifications: Keeps players informed about available commands as soon as they join.
+
+📜 COMMANDS
+/getopgear - (Admin Only) Instantly equips you with the "Excalibur" sword and God-tier armor.
+/smp - Shows core version information and quick server stats.
